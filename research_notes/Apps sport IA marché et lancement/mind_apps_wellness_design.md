@@ -243,6 +243,15 @@ The premium look in late 2026 is a quiet neutral canvas (either warm off-white o
 - **How We Feel**: near-black #181818 39% with muted clay #8A736C and soft yellow #D5D280 — dark but warm — [How We Feel US](https://apps.apple.com/us/app/id1562706384). **Balance**: #F7F8FA and white with one aqua #52CED3 16% and charcoal #32383B. **Petit BamBou**: white, pale blue #F1FAFD, navy #31468F, turquoise #40C5B4. **Liven**: pale mint #EBF4F4, olive #2E391B, lime #A4C563, blush #DCC8C0.
 - Contrast case, **Version 2.0: Upgrade ton corps** (released Nov 2026): approximate sampled colours #090A0E 14%, #DFE7EF 13%, #4D5361 13%, #7F95AB 11%, #283746 11%, #212024 10%, #0D121A 8% — cold blue-black with HUD corner brackets, tick marks, condensed numerals ("V1.7 ▲0.2"), glowing teal/blue rings, 3D body render — [Version 2.0 FR page](https://apps.apple.com/fr/app/id6807027760).
 
+- **Apple Design Awards as a signal of what Apple rewards in this category.** Gentler Streak won the 2024 award for Social Impact; Apple's write-up describes "an optimistic and encouraging vibe that considers physical fitness and mental well-being equally", data "presented in a colorful, approachable design" and "an abstract mascot named Yorhart" — [Apple Developer, Behind the Design, 11 Jul 2024](https://developer.apple.com/news?id=3m0ht22s). In the 2026 awards, two recovery apps are finalists: *The Outsiders: Athlete Tracker* (Interaction; by the Gentler Streak team; "Training Readiness Score, a beautiful data visualization that shows training load alongside metrics such as sleep quality and resting heart rate") and *Harvee* (Social Impact; "There's a lot of data involved, but it's all guided by a friendly little guy who sits at the center of the experience and serves as an avatar for a person's state. And because recovery recommendations are powered by on-device foundation models, sensitive health data stays secure.") — [Apple Design Awards page, fetched 2026-12-08](https://developer.apple.com/design/awards/), [Gentler Stories, 18 May 2026](https://gentlerstories.com/newsroom/20260518toadafinalist). Other 2026 entries are praised for "best-in-class Liquid Glass integration" (same Apple page).
+- Gentler Streak's makers on their approach: the main challenge was "how to present tons of numbers in a simple way that everyone could understand without deep health and fitness knowledge"; "With the design, we aim to create a soft, cozy, warm, homey atmosphere… supportive but not cheesy, motivating but not fake-hyped"; and a warning against apps that "look cool and funky but have poor UX" — [Sketch blog interview, 11 Sep 2024](https://www.sketch.com/blog/gentler-streak). "Statistics are just numbers. Without knowing how to interpret them, they are meaningless." — Katarina Lotrič in [Apple's Behind the Design](https://developer.apple.com/news?id=3m0ht22s).
+- Bevel judged by a French tech outlet: "L'interface de Bevel est une petite leçon de design. C'est fluide, joli et natif iOS — vous profiterez donc par exemple de la barre de navigation en mode Liquid Glass"; three scores shown up front "avec un code couleur on ne peut plus clair"; "Là où Whoop prend un malin plaisir à vous péter le moral au réveil avec un score de récupération rouge sang à 30 %, Bevel se veut psychologiquement plus clément avec son code couleur" — [Frandroid, 20 Jun 2026](https://www.frandroid.com/marques/apple/3143661_six-mois-avec-bevel-comment-jai-enfin-utilise-les-donnees-de-mon-apple-watch-pour-ma-sante). A UI breakdown notes Bevel offers "both light and dark themes with illustrative or minimalistic backgrounds" — [ScreensDesign](https://screensdesign.com/showcase/bevel-health-performance).
+- Endel's own art director names "Spacecraft and witchcraft" as inspirations — [Endel help centre, "Backstory: Visual Language"](https://endel.zendesk.com/hc/en-us/articles/360019510740-Backstory-Visual-Language); the founders describe "thin white lines and sparkling dots… on a black screen" — [Readymag blog, 4 May 2022](https://blog.readymag.com/tune-in-drop-out-how-endel-helps-get-into-the-flow-via-immersive-soundscapes-5ab08d932687/). A third-party brand library lists Endel as monochrome (#000000, #FFFFFF, #808080, #BFBFBF) — [Mobbin, updated 14 Oct 2026](https://mobbin.com/colors/brand/endel) (third-party, not an official guideline).
+- Third-party values for cross-checking my samples: a teardown of stoic.'s screenshots samples #000000, #FFFFFF, #2A2A2A, #8FABD8 (the single cool accent) and #F2F2F0 (warm off-white backdrop) — [floow.design](https://www.floow.design/aso-screens/stoic); a brand library lists Ladder as #0E0E0E, #E5FF00 and #E1E1E1 — [Mobbin, updated 17 Nov 2026](https://mobbin.com/colors/brand/ladder); a site capture records #0e0e0e, #fafafa, #e6ff00 with headings in EK Modena Extended Heavy — [UI Discovery, Sept 2026](https://uidiscovery.com/sites/ladder). All third-party and approximate.
+- Trend write-ups (opinion pieces, 2025–2026): the category converged on "muted oranges, dusty slate blues, and purple gradients", and "by 2026 the purple gradient is so common in wellness that it reads as a category default rather than a brand" — [ColorSift, 25 Jun 2026](https://colorsift.com/articles/wellness-apps-color-psychology-calm-headspace); healthtech brands move to "warm and unexpected palettes", "serif headlines and custom typefaces in place of neutral sans serifs", "illustration, painting and landscape photography in place of stock photos" — [Feely studio, 1 Dec 2026](https://www.feelystudio.com/journal/the-evolution-of-healthtech-design).
+- Research on user preference: in an A/B study of mental well-being app interfaces, blue and green got the highest attractiveness ratings, participants preferred the light theme over the dark theme, and illustrations over photographs — [GRID symposium paper, Nov 2026](https://www.grid.uns.ac.rs/symposium/download/2026/55.pdf). A practitioner article reports that users in distress described comparable apps as "too bright, too happy, and too overwhelming" and that the team settled on "muted, earthy tones… soft greens and taupes" with no "bright alerts or sudden animations" — [Smashing Magazine, 9 Jul 2026](https://www.smashingmagazine.com/2026/07/designing-distressed-users-mental-health-apps-ui/).
+- Haptics and motion, Apple's rules (no app-specific source found): "Often, the best haptic experience is one that people may not be conscious of, but miss when it's turned off"; "Avoid overusing haptics"; "Make haptics optional"; system types are Notification (Success, Warning, Error), Impact (Light, Medium, Heavy, Rigid, Soft) and Selection — [HIG Playing haptics](https://developer.apple.com/design/human-interface-guidelines/playing-haptics). "Aim for brevity and precision in feedback animations"; "Don't add motion for the sake of adding motion" — [HIG Motion](https://developer.apple.com/design/human-interface-guidelines/motion).
+
 ### Inferences
 - Background tone is the first signal. Premium wellness = off-white with a warm or lavender cast (Bevel, Stoic, ALO, Tolan, Balance) or a *soft* charcoal with a blue/green cast and gradients (Oura #19191E–#222326, WHOOP #283339→#101518). Pure #000000 with neon reads as gamer/tactical unless it is softened by photography and thin lines (Oura).
 - One accent family at a time, at low coverage: Apple Fitness's green covers about 1% of pixels, Ladder's volt about 9%, Balance's aqua 16%. The accent marks state or action; it is not wallpaper.
@@ -252,9 +261,10 @@ The premium look in late 2026 is a quiet neutral canvas (either warm off-white o
 
 ### Gaps
 - Typeface names for Oura, Bevel, Stoic, RISE, Endel, Calm's app, Ladder and ALO are not confirmed by an official source in what I collected; descriptions are from viewing screenshots.
-- Haptics and motion cannot be observed from store screenshots; no official source describing the haptic design of these apps was collected.
+- Haptics and motion cannot be observed from store screenshots; no source describing the haptic design of these specific apps was collected (only Apple's general rules are cited).
 - Calm has no public official guideline that I could verify; the two hex values come from third-party brand libraries.
-- Apple Design Awards 2025/2026 pages were scraped (files `scr_ada.md`, `scr_ada2025.md`) but had not yet been read when this first version was saved — see update below if present.
+- The preference study cited (light theme and illustrations preferred) concerns mental well-being apps in general; no equivalent study was found for fitness/recovery apps, where the leaders (Oura, WHOOP) are dark.
+- Apple Fitness+ and the Ladder app's in-app typography were not documented by an official source; only store screenshots and third-party captures were used.
 
 ---
 
@@ -272,6 +282,14 @@ The premium look in late 2026 is a quiet neutral canvas (either warm off-white o
 - Headspace rule that keeps a bright palette from looking childish: one dominant colour (orange) "supported by white and dark grey", accents "sparingly", text never pure black but Warm Grey 700 #2D2C2B on Warm Grey 100 #F9F4F2 — [Headspace guidelines](https://live.standards.site/headspace/color).
 - Finch has the highest rating in the whole study (4.95 on 783,683 US ratings) with a fully gamified loop (pet growth, adventures, rewards) rendered in pastel colours — [Finch US](https://apps.apple.com/us/app/id1528595748). Pixelio (pixel-art RPG habits) holds 4.83 on 1,148 FR ratings — [Pixelio](https://apps.apple.com/fr/app/id6761470365).
 
+- Evidence on gamification in calm contexts: a review of the literature summarised in Oct 2026 reports that across 38 studies gamification "made no difference to how well depression apps worked or how long people kept using them", that an intact streak nudges repetition but "a visible broken streak may reduce engagement", and that missing one day did not materially affect habit formation in a 12-week study — [tabula blog, 28 Oct 2026](https://blog.tabula.re/do-streaks-help-mental-health-apps) (secondary source written by an app maker; the underlying studies were not checked individually).
+- In interviews with users of self-care apps, Finch's pet "took away the association with a self-care app and made them feel comfortable", while "gamification in Calm was perceived as distracting and not relaxing" — [University of Twente bachelor thesis, 21 Jul 2023](https://essay.utwente.nl/fileshare/file/96506/Krasteva_BA_BMS_.pdf) (small qualitative sample).
+- A study of mindfulness apps found users "prefer elements that focus on individual progress over elements with social aspects like interaction or comparison" and warns that "cluttered and overwhelming gamification concepts might result in adverse effects" — [KIT, HICSS paper, 20 Sep 2022](https://publikationen.bibliothek.kit.edu/1000154736/150093136).
+- Design-practice advice for fitness dashboards: "Count weeks, not days", "Planned rest days should extend a streak, not pause it", "Celebrate the return", "Compare to self, not others", show progress "as trends over weeks and months, personal bests and milestones" — [Designify, 29 Oct 2026](https://designify.design/blog/fitness-app-ui-design) (agency blog, opinion).
+- Gentler Streak's line "Move consistently, not constantly", with rest counted as part of the activity path — [Gentler Streak site](http://gentler.app/), [Apptisan interview, 29 Aug 2024](https://apptisan.substack.com/p/apptisan-025-gentler-streak): "We avoid big words, throwing stats in your face, or making you compete with anyone, even yourself."
+- Bevel's "psychologically more lenient" colour code compared with WHOOP's blood-red 30% recovery, per [Frandroid, 20 Jun 2026](https://www.frandroid.com/marques/apple/3143661_six-mois-avec-bevel-comment-jai-enfin-utilise-les-donnees-de-mon-apple-watch-pour-ma-sante).
+- Apple's rule on colour as vocabulary: "Avoid using the same color to mean different things"; "If you apply color, reserve it for elements that truly benefit from emphasis, such as status indicators or primary actions" — [HIG Color](https://developer.apple.com/design/human-interface-guidelines/color).
+
 ### Inferences
 
 **How to keep levels/scores while staying calm**
@@ -282,46 +300,65 @@ The premium look in late 2026 is a quiet neutral canvas (either warm off-white o
 5. Replace XP bars and badge grids with a thin ring or arc, a soft glow or a slightly richer background when a threshold is passed; celebrate with motion and haptic rather than with more chrome.
 6. Dark mode in soft charcoal with a slight warm or green cast; never neon on pure black for the default screens.
 
-**Three palette PROPOSALS (my proposals — not official values of any brand; each is tied to the references above; check contrast before use)**
+**Three palette PROPOSALS (my proposals — not official values of any brand; each is tied to the references above). Contrast ratios are my own calculation with the WCAG relative-luminance formula; thresholds used are those Apple cites (4.5:1 for text up to 17 pt, 3:1 for 18 pt+ or bold — see question 8).**
 
-*Proposal A — "Sable & Sauge" (warm light, closest to Tolan / Headspace neutrals / Bevel)*
-- Background: #F7F3EC (warm off-white; family of Headspace Warm Grey 100 #F9F4F2 and Tolan's sampled cream #F6F6EA)
-- Surface / cards: #FFFFFF; secondary surface #EDE7DC (family of Headspace Warm Grey 200 #E2DED9)
-- Text: #2D2C2B (this exact value is Headspace's official "Warm Grey 700", used as their black); secondary text #63605D (official Headspace Warm Grey 500)
-- Primary accent (progress, main action): sage green #6F8F72 (inspired by Tolan's sampled #A4BF81 and Liven's olive, darkened for contrast)
-- Reward accent (records, level passed): soft amber #E0A95B (inspired by Gentler Streak's sampled sand #E1C09E and Headspace Orange 100 #FFA500, desaturated)
-- Alert / low state: terracotta #C4614A
-- Dark variant background: #1E1F1C with surfaces #2A2B27.
+*Proposal A — "Sable & Sauge" (warm light; closest to Tolan, Headspace neutrals, Bevel, Gentler Streak)*
 
-*Proposal B — "Brume & Charbon" (soft dark, closest to Oura / WHOOP gradient)*
-- Background gradient: #20262B → #121518 (same idea as WHOOP's official background gradient #283339 → #101518 and Oura's sampled #19191E / #222326)
-- Surface: #262C31; hairlines #33454F (Oura sampled value)
-- Text: #F2F0EB (warm white); secondary #9BA7AD
-- Primary accent (progress): misty teal #7FC8B5 (a softened relative of WHOOP's official teal #00F19F)
-- Reward accent: pale gold #E6C98A
-- Data colours: sleep #7BA1BB (official WHOOP Sleep), effort #67AEE6 (official WHOOP Recovery Blue), alert #E07A5F
-- Light variant background: #F4F5F3.
+| Role | Hex (PROPOSAL unless stated) | Tied to | Contrast check |
+|---|---|---|---|
+| Background | #F7F3EC | family of Headspace's official Warm Grey 100 #F9F4F2 and Tolan's sampled cream #F6F6EA | — |
+| Card surface | #FFFFFF; secondary #EDE7DC | Bevel / Gentler Streak white cards; Headspace Warm Grey 200 #E2DED9 family | — |
+| Text | #2D2C2B (this exact value is Headspace's official Warm Grey 700, "used as the 'black' text color") | Headspace guideline | 12.6:1 on background, 13.9:1 on white |
+| Secondary text | #63605D (official Headspace Warm Grey 500) | Headspace guideline | 5.7:1 on background |
+| Primary accent — text, buttons | sage #4F6F55 | darkened from Tolan's sampled sage #A4BF81 / Liven's olive | 5.1:1 on background; white label on it 5.6:1 |
+| Primary accent — rings, fills, large shapes only | #6F8F72 | same family | 3.3:1 on background (not for small text) |
+| Reward accent (records, level passed) | soft amber #E0A95B | Gentler Streak's sampled sand #E1C09E, Headspace Orange 100 #FFA500 desaturated | 1.9:1 on background → use as a fill with dark text on it (6.6:1), never as text |
+| Low state / alert | terracotta #A84A35 | warm red instead of WHOOP's #FF0026 | 5.1:1 on background |
+| Dark variant | background #1E1F1C, surface #2A2B27, text #F2F0EB, accent #A4BF81 | Tolan sage on warm charcoal | text 14.5:1; accent 8.2:1 |
 
-*Proposal C — "Craie & Encre + éclat" (editorial light, keeps a trace of the volt identity; closest to Stoic / ALO / Ladder / Apple Fitness)*
-- Background: #F3F2EE (chalk; family of Stoic's sampled #F1F2F4 and ALO's whites, warmed)
-- Surface: #FFFFFF; borders #D9D8D2
-- Text: #141313 (official Headspace Warm Grey 800) or #1B1B19; secondary #6B6A66
-- Primary accent: deep green #1F3D33 (buttons, links)
-- Reward accent, used only on earned progress and at very small coverage like Apple Fitness's green (≈1% sampled): soft volt #DDF24A (a calmer relative of Ladder's sampled #EDFF42 and of the current #C8FF00), always on dark or deep-green ground, never as text on white
-- Alert: #B5523B
-- Dark variant: #151614 with deep-green surfaces #1F2A25.
+*Proposal B — "Brume & Charbon" (soft dark; closest to Oura and the WHOOP gradient)*
 
-**Font pairings available for iOS (inference from the references; licences to be checked before shipping)**
-- System, zero cost: **New York** (Apple's system serif) for the sentence/hero line + **SF Pro** for UI + **SF Pro Rounded** or SF Mono-style tabular figures for numbers. Closest system equivalent of the Oura serif + sans approach; best Dynamic Type support.
-- Open-licence serif + sans (SIL Open Font License, bundle in the app): **Fraunces** or **Newsreader** or **Instrument Serif** (display) + **Inter** or **Figtree** (UI). Figtree is the face a 2026 site-analysis reports Calm's website using — [shadcn.io Calm design read, 13 May 2026](https://www.shadcn.io/design/calm) (third-party observation) — and is named by a third-party tool as the closest free match to Headspace Aperçu — [PikSpec, 14 Oct 2026](https://www.pikspec.com/design-systems/headspace).
-- Rounded friendly sans (Gentler Streak / Bevel feeling): **Nunito** or **DM Sans** (open) with SF Pro Rounded for numbers.
-- Licensed options matching the references: **Proxima Nova** + **DIN Pro** (WHOOP's official pairing — [WHOOP guidelines](https://developer.whoop.com/assets/files/WHOOP%20-%20Brand%20&%20Design%20Guidelines-bdea3554e94b4ea09e68695b1e8dc8e7.pdf)); **Aperçu** by Colophon (basis of Headspace's custom face — [Headspace typography](https://live.standards.site/headspace/typography)).
-- For an app that already uses Space Grotesk + JetBrains Mono: keeping the mono for figures is compatible with Proposal C; replacing uppercase tracked titles by a serif sentence line is the single change that moves the feel most from "HUD" to "wellness".
+| Role | Hex (PROPOSAL unless stated) | Tied to | Contrast check |
+|---|---|---|---|
+| Background gradient | #20262B → #121518 | same idea as WHOOP's official gradient #283339 → #101518 and Oura's sampled #19191E / #222326 | — |
+| Surface | #262C31 | WHOOP sampled #252C32 | — |
+| Hairlines, ring tracks | #33454F (value sampled from Oura's screenshots) | Oura | decorative only (1.4:1) |
+| Text | warm white #F2F0EB | Oura's off-white labels | 12.4:1 on surface, 13.4:1 on #20262B |
+| Secondary text | #9BA7AD | Oura sampled #5F707B lightened | 5.7:1 on surface |
+| Primary accent (progress, main action) | misty teal #7FC8B5 | softened relative of WHOOP's official teal #00F19F | 7.3:1 on surface |
+| Reward accent | pale gold #E6C98A | Oura's warm crown/"optimal" tone seen on screenshots | 8.8:1 on surface |
+| Sleep / effort data colours | #7BA1BB (official WHOOP Sleep) / #67AEE6 (official WHOOP Recovery Blue) | WHOOP guideline | 5.2:1 / 5.9:1 on surface |
+| Low state / alert | muted coral #E07A5F | instead of pure red | 4.8:1 on surface |
+| Light variant | background #F4F5F3, text #20262B | — | to be checked when built |
+
+*Proposal C — "Craie & Encre + éclat" (editorial light that keeps a trace of the volt identity; closest to Stoic, ALO, Ladder, Apple Fitness)*
+
+| Role | Hex (PROPOSAL unless stated) | Tied to | Contrast check |
+|---|---|---|---|
+| Background | chalk #F3F2EE | Stoic's sampled #F1F2F4 (a third-party teardown samples #F2F2F0), ALO's whites | — |
+| Surface / borders | #FFFFFF / #D9D8D2 | Stoic, ALO | — |
+| Text | #141313 (official Headspace Warm Grey 800) | Stoic's near-black type | 16.6:1 on background |
+| Secondary text | #6B6A66 | Stoic's sampled grey #656668 | 4.8:1 on background |
+| Primary accent (buttons, links) | deep green #1F3D33 | ALO / editorial wellness; replaces black | 10.6:1 on background; white label 11.8:1 |
+| Reward accent — only on earned progress, tiny coverage | soft volt #DDF24A | calmer relative of Ladder's volt (sampled #EDFF42; third-party brand libraries list #E5FF00 / #E6FF00) and of the current #C8FF00; Apple Fitness's green covers about 1% of its screenshots | 1.1:1 on chalk → never on a light ground; always on deep green (9.5:1) or dark (14.6:1), or as a fill with dark text (14.9:1) |
+| Low state / alert | #A84A35 | — | 5.1:1 on background |
+| Dark variant | background #151614, surface #1F2A25, text #F2F0EB | — | text 13.0:1 on surface |
+
+Which one for which intent (inference): A is the furthest from "gamer" and the closest to the French calm apps (Petit BamBou, MindDay); B keeps a performance feel and suits an app opened at night or at the gym; C keeps the existing volt as a signature while changing the canvas, and is the cheapest migration for an app that already uses a mono face for figures.
+
+**Font pairings available for iOS (inference from the references; facts on availability are cited)**
+- **System, no licence cost: New York (serif) for the sentence/hero line + SF Pro for interface text + SF Pro Rounded or SF Mono for numbers.** Apple describes New York as "a serif typeface family designed to work well by itself and alongside the SF fonts" and says SF Pro comes in "rounded variants you can use to coordinate text with the appearance of soft or rounded UI elements" — [HIG Typography](https://developer.apple.com/design/human-interface-guidelines/typography). "System fonts automatically support Dynamic Type… If you use a custom font, make sure it implements the same behaviors" (same page). Caution: the downloadable SF font files are licensed "solely for creating mock-ups of user interfaces" and "You may not embed the Apple Font in any software programs" — [Apple Fonts page](https://developer.apple.com/fonts/); in a native app these faces are reached through the system font APIs, not by bundling the files (to be confirmed for a web/PWA build, where they are only available on Apple devices through the system font stack).
+- **Open licence, bundle freely (SIL Open Font License 1.1): Fraunces or Instrument Serif for display + Inter or Figtree for interface.** Fraunces: "a display, 'Old Style' soft-serif typeface", OFL-1.1 — [GitHub undercasetype/Fraunces](https://github.com/undercasetype/Fraunces). Instrument Serif: "A condensed, display serif", SIL OFL 1.1 — [GitHub Instrument/instrument-serif](https://github.com/Instrument/instrument-serif). Inter: "a typeface carefully crafted & designed for computer screens", SIL OFL 1.1, with tabular numbers as an OpenType feature — [GitHub rsms/inter](https://github.com/rsms/inter). Figtree: "A friendly, simple geometric sans serif font", OFL-1.1 — [GitHub erikdkennedy/figtree](https://github.com/erikdkennedy/figtree). Figtree is the face a 2026 site read reports on calm.com — [shadcn.io, 13 May 2026](https://www.shadcn.io/design/calm) (third-party observation) — and a third-party tool names it the closest free match to Headspace's custom face — [PikSpec, 14 Oct 2026](https://www.pikspec.com/design-systems/headspace).
+- **Suggested pairings per proposal (PROPOSAL):** A → Fraunces (soft, warm) + Figtree, numbers in Figtree tabular or SF Pro Rounded; B → New York + SF Pro, numbers in SF Pro Rounded (closest to the Oura serif-plus-sans feel seen on its screenshots); C → Instrument Serif + Inter, numbers in Inter tabular or the existing JetBrains Mono.
+- **Licensed faces used by the references:** Proxima Nova for words and DIN Pro for numbers (WHOOP's official pairing — [WHOOP guidelines](https://developer.whoop.com/assets/files/WHOOP%20-%20Brand%20&%20Design%20Guidelines-bdea3554e94b4ea09e68695b1e8dc8e7.pdf)); Headspace Aperçu, a custom cut by Colophon Foundry — [Headspace typography](https://live.standards.site/headspace/typography); EK Modena Extended Heavy for Ladder's headings with SF Pro Display for body, as captured on its website by a third-party tool — [UI Discovery, Sept 2026](https://uidiscovery.com/sites/ladder).
+- For an app that already uses Space Grotesk + JetBrains Mono: keeping the mono for figures is compatible with Proposal C; replacing uppercase tracked titles by a sentence-case serif line is the single change that moves the feel most from "HUD" to "wellness". Apple's own advice goes the same way: "Minimize the number of typefaces you use" and "In general, avoid light font weights" — [HIG Typography](https://developer.apple.com/design/human-interface-guidelines/typography).
+
 
 ### Gaps
-- No contrast ratios were computed for the proposals; they must be tested against the 4.5:1 body-text threshold (question 8) in both modes.
+- Contrast ratios for the proposals were calculated by me, not measured on a device; they must be re-tested in the real interface, in both appearances and with Increase Contrast on.
 - No user test or published A/B evidence was found on whether calm vs gamer styling changes conversion for this category.
-- Licence terms of the commercial fonts were not checked.
+- Licence terms of the commercial fonts (Proxima Nova, DIN Pro, Aperçu, EK Modena) were not checked; Newsreader, Nunito and DM Sans were not verified and were dropped from the pairings.
+- Whether a web-based (PWA) build can show New York and SF Pro Rounded reliably on iPhone was not tested.
 
 ---
 
@@ -345,6 +382,11 @@ Premium wellness listings use one calm background for the whole set, a 2-to-6-wo
 - **Ladder** (performance reference): volt-to-white first frame with stacked tilted phones and press laurels, then white backgrounds with uppercase extended captions of 4 to 5 words ("A PLAN FOR EVERY WORKOUT") — [Ladder US page](https://apps.apple.com/us/app/id1502936453).
 - **Tolan**: cream background, large captions in a soft humanist face (6 to 9 words), a user quote and "Loved by over 1 million people" with press logos on screenshot 2 — [Tolan US page](https://apps.apple.com/us/app/id6477549878).
 
+- Apple's own guidance: "You can feature up to 10 screenshots… Depending on the orientation of your screenshots, the first one to three images will appear in search results when no app preview is available, so make sure these highlight the essence of your app. Focus each subsequent screenshot on a main benefit or feature… If your app supports Dark Mode, consider including at least one screenshot that showcases what the experience looks like" — [Apple, App Store product page](https://developer.apple.com/app-store/product-page/). "Use screenshots to depict your app or game in use… Stay focused on the core user experience" — [Apple, asset best practices](https://developer.apple.com/app-store/asset-best-practices). Subtitles are limited to 30 characters (product page guidance above).
+- An agency teardown of 15 top health and fitness apps: "10 of 15 apps use an Apple badge in their first three screenshots", "9 of 15 don't show the app in the first screenshot", "Only 2 of 15 sell the outcome with before-and-after screens", and the advice "Write headlines as a user journey, not a feature list" — [Applica, 3 Dec 2026](https://applica.agency/webinars/aso-teardown-2-what-top-health-and-fitness-apps-get-right-and-wrong-in-their-app-store-screenshots).
+- An agency's summary of A/B tests across 8 categories: for fitness the winning layout was "Portrait, no device frame" with benefit-first captions ("Action imagery with outcome callouts outperformed feature lists"); for healthcare "Professionalism cues — frame, white space — outperformed lifestyle imagery"; "Benefit-first captions won in 6 of 8 categories" — [SEM Nexus, 29 Jun 2026](https://semnexus.com/app-store-screenshot-design-ab-test-results-8-categories) (agency claim; test sizes not given in what I read).
+- Third-party teardowns agree with what I saw: stoic. uses a "warm off-white" backdrop, "heavy grotesque sans-serif, centered, sentence case" captions and a first frame with "brand promise + awards; zero UI visible" — [floow.design](https://www.floow.design/aso-screens/stoic); Endel uses "pure #000000 black or radial gray gradients", no photography, and a first frame with no interface, which the teardown calls "a conversion gamble" — [floow.design](https://www.floow.design/aso-screens/endel); Ladder's first frame is "GET STRONGER, WITH A PLAN." with "App Store App of the Year 2025 Finalist" — [Screenspo](https://www.screenspo.com/apps/ladder).
+
 ### Inferences
 - What the premium sets share and Version 2.0 does not: a single quiet background, one type treatment per caption, no ornament around the frame, straight-on device, and UI that is readable at thumbnail size (one ring, one sentence).
 - What Version 2.0 already does like the leaders: short benefit captions, coach-chat screenshot with a concrete answer ("t'as dormi que 6 h 10 hier… Vise 00 h 15"), which is exactly the "specific, not generic" proof that reviews reward.
@@ -352,7 +394,7 @@ Premium wellness listings use one calm background for the whole set, a 2-to-6-wo
 - The "V1.7" body-version idea is distinctive and maps well onto the calm long-term metrics used by WHOOP ("WHOOP Age") and Oura ("8 years younger"); it can be kept while changing the dressing.
 
 ### Gaps
-- No conversion data per screenshot style was found; the comparison is descriptive.
+- No conversion data per screenshot style for these specific apps was found; the only test results cited come from an agency summary without sample sizes.
 - Only the first 5–6 screenshots of the US (or FR) iPhone sets were viewed; preview videos and iPad sets were not.
 
 ---
@@ -360,19 +402,58 @@ Premium wellness listings use one calm background for the whole set, a 2-to-6-wo
 ## 8. Which Apple Human Interface Guidelines points matter most for a health app's look and accessibility?
 
 ### Takeaway
-(First version — to be completed from the scraped HIG pages listed below.) The points that matter are: sufficient text contrast in both appearances, support for Dynamic Type with the system text styles, a dark mode built from semantic colours rather than an inverted light theme, never conveying a state by colour alone, and restrained use of Liquid Glass (iOS 26) on navigation layers with legibility preserved.
+Seven points carry most of the weight: (1) text contrast of at least 4.5:1, checked in light and dark; (2) never colour alone for a state — add a word, icon or shape; (3) Dynamic Type, with text able to grow to at least 200%; (4) a real dark mode built on colours with light, dark and increased-contrast variants, with no in-app theme switch; (5) Liquid Glass only on the navigation and controls layer, with colour used sparingly on it; (6) charts with a plain-language headline and accessibility labels; (7) HealthKit etiquette — ask for data in context, and never imitate Apple's Activity rings. The current "neon on black + tiny uppercase labels" style is the one most exposed on points 1, 2, 3 and 5.
 
 ### Cited Findings
-- Apple introduced the "Liquid Glass" material with the iOS 26 design announced on 9 June 2025 — [Apple Newsroom, June 2025](https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/) (page scraped to `scr_apple_lg.md`).
-- Oura's redesigned iOS app uses Liquid Glass elements on its three core tabs — [Wareable, 21 Oct 2025](https://www.wareable.com/wearable-tech/oura-cumulative-stress-cycle-insights-advisor-update-rollout-app-redesign).
-- HIG pages collected for this question: [Typography](https://developer.apple.com/design/human-interface-guidelines/typography), [Dark Mode](https://developer.apple.com/design/human-interface-guidelines/dark-mode), [Charting data](https://developer.apple.com/design/human-interface-guidelines/charting-data).
+(HIG pages read on 2026-12-08; quotes are verbatim.)
+
+**Contrast**
+- Apple's Accessibility Inspector uses WCAG Level AA values: text up to 17 pt, all weights → **4.5:1**; text 18 pt and above → **3:1**; bold text, all sizes → **3:1**. "If your app doesn't provide this minimum contrast by default, ensure it at least provides a higher contrast color scheme when the system setting Increase Contrast is turned on." "If your app supports Dark Mode, make sure to check the minimum contrast in both light and dark appearances." — [HIG Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility).
+- "At a minimum, make sure the contrast ratio between colors is no lower than 4.5:1. For custom foreground and background colors, strive for a contrast ratio of 7:1, especially in small text." — [HIG Dark Mode](https://developer.apple.com/design/human-interface-guidelines/dark-mode).
+
+**Colour is not enough on its own**
+- "Convey information with more than color alone." "Offer visual indicators, like distinct shapes or icons, in addition to color to help people perceive differences in function and changes in state." — [HIG Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility).
+- "Avoid relying solely on color to differentiate between objects, indicate interactivity, or communicate essential information." "Avoid using the same color to mean different things." — [HIG Color](https://developer.apple.com/design/human-interface-guidelines/color).
+
+**Text size and Dynamic Type**
+- "Ideally, give people the option to enlarge text by at least 200 percent." Default and minimum sizes on iOS: **17 pt default, 11 pt minimum** — [HIG Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility), [HIG Typography](https://developer.apple.com/design/human-interface-guidelines/typography).
+- "In general, avoid light font weights… prefer Regular, Medium, Semibold, or Bold font weights, and avoid Ultralight, Thin, and Light"; "If you use a custom font with a thin weight, aim for larger than the recommended sizes"; "System fonts automatically support Dynamic Type… If you use a custom font, make sure it implements the same behaviors"; "Minimize the number of typefaces you use, even in a highly customized interface"; "Prioritize important content when responding to text-size changes." — [HIG Typography](https://developer.apple.com/design/human-interface-guidelines/typography).
+- Controls: default control size on iOS **44×44 pt**, minimum 28×28 pt — [HIG Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility).
+
+**Dark Mode**
+- "Avoid offering an app-specific appearance setting." "Ensure that your app looks good in both appearance modes." "In rare cases, consider using only a dark appearance in the interface. For example, it can make sense for an app that supports immersive media viewing…" (Apple's example is Stocks.) "The color palette in Dark Mode includes dimmer background colors and brighter foreground colors… these colors aren't necessarily inversions of their light counterparts." "Embrace colors that adapt to the current appearance." "Test your content… in Dark Mode with Increase Contrast and Reduce Transparency turned on (both separately and together)." — [HIG Dark Mode](https://developer.apple.com/design/human-interface-guidelines/dark-mode).
+- "If you define a custom color, make sure to supply light and dark variants, and an increased contrast option for each variant." "Even if your app ships in a single appearance mode, provide both light and dark colors to support Liquid Glass adaptivity in these contexts." — [HIG Color](https://developer.apple.com/design/human-interface-guidelines/color).
+
+**Liquid Glass (iOS 26)**
+- Apple announced the new design on 9 June 2025: Liquid Glass is a "translucent material [that] reflects and refracts its surroundings", used for controls, tab bars and sidebars; "In iOS 26, when users scroll, tab bars shrink to bring focus to the content" — [Apple Newsroom, June 2025](https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/).
+- "Liquid Glass forms a distinct functional layer for controls and navigation elements — like tab bars and sidebars — that floats above the content layer." "Don't use Liquid Glass in the content layer." "Use Liquid Glass effects sparingly… Limit these effects to the most important functional elements in your app." "Only use clear Liquid Glass for components that appear over visually rich backgrounds"; over bright content "consider adding a dark dimming layer of 35% opacity." The material's look changes when people "turn on accessibility settings that reduce transparency or increase contrast." — [HIG Materials](https://developer.apple.com/design/human-interface-guidelines/materials).
+- "Apply color sparingly to the Liquid Glass material, and to symbols or text on the material. If you apply color, reserve it for elements that truly benefit from emphasis, such as status indicators or primary actions." "To emphasize primary actions, apply color to the background rather than to symbols or text." "If your app features colorful backgrounds or visually rich content, prefer a monochromatic appearance for toolbars and tab bars." — [HIG Color](https://developer.apple.com/design/human-interface-guidelines/color).
+- In the field: Oura's redesigned iOS app uses Liquid Glass on its three core tabs — [Wareable, 21 Oct 2025](https://www.wareable.com/wearable-tech/oura-cumulative-stress-cycle-insights-advisor-update-rollout-app-redesign); Bevel's navigation bar is in Liquid Glass — [Frandroid, 20 Jun 2026](https://www.frandroid.com/marques/apple/3143661_six-mois-avec-bevel-comment-jai-enfin-utilise-les-donnees-de-mon-apple-watch-pour-ma-sante); 2026 Apple Design Award entries are praised for "best-in-class Liquid Glass integration" — [Apple Design Awards](https://developer.apple.com/design/awards/).
+
+**Charts and health data**
+- "Keep a chart simple, letting people choose when they want additional details." "Aid comprehension by adding descriptive text to the chart… brief descriptive text that serves as a headline or summary." "In general, prefer using common chart types." "Make every chart in your app accessible… provide both accessibility labels that describe chart values and components." — [HIG Charting data](https://developer.apple.com/design/human-interface-guidelines/charting-data).
+- HealthKit: "Request access to health data only when you need it… not immediately after your app launches." "Write a few succinct sentences that explain why you need the information and how people can benefit." "Avoid adding custom screens that replicate the standard permission screen's behavior." "During the app submission process, you must provide a URL to a clearly stated privacy policy." — [HIG HealthKit](https://developer.apple.com/design/human-interface-guidelines/healthkit).
+- Activity rings: "Use Activity rings for Move, Exercise, and Stand information only." "Don't attempt to replicate or modify Activity rings for other purposes or to display other types of data." "Don't use Activity rings for ornamentation." "Never use Activity rings in your app's icon or marketing materials." — [HIG HealthKit](https://developer.apple.com/design/human-interface-guidelines/healthkit).
+
+**Motion and haptics**
+- "Add motion purposefully… Gratuitous or excessive animation can distract people and may make them feel disconnected or physically uncomfortable." "Make motion optional." "In apps, generally avoid adding motion to UI interactions that occur frequently." — [HIG Motion](https://developer.apple.com/design/human-interface-guidelines/motion). With Reduce Motion on: reduce "automatic and repetitive animations, including zooming, scaling, and peripheral motion", tighten springs "to reduce bounce effects", replace transitions "with fades", avoid "animating into and out of blurs" — [HIG Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility).
+- "Use system-provided haptic patterns according to their documented meanings." "Avoid overusing haptics." "Make haptics optional." — [HIG Playing haptics](https://developer.apple.com/design/human-interface-guidelines/playing-haptics).
 
 ### Inferences
-- See update below.
+- A volt accent passes contrast only on dark ground: by my calculation #C8FF00 is about 16:1 on near-black but about 1.2:1 on white, so a light "wellness" theme cannot use it for text or thin lines; it has to become a fill behind dark text or stay on a dark chip. Headspace's own orange #FF7300 has the same limit on its warm grey (about 2.5:1), which is why Headspace sets text in #2D2C2B.
+- HUD-style micro-labels (very small, uppercase, widely tracked, thin) are the element most likely to fall under the 11 pt minimum and to break when text is enlarged to 200%; a calmer type scale solves both design and accessibility at once.
+- Three coloured rings for effort, recovery and sleep (WHOOP, Bevel) are accepted practice, but they must not look like Apple's Move/Exercise/Stand rings or reuse their colours; different thickness, arcs rather than closed concentric rings, and a word label under each keep things clear of that rule.
+- Every score needs a word next to its colour ("Solide", "À ménager") — this satisfies "more than color alone" and is exactly what Oura does.
+- A dark-only app is tolerated by Apple only "in rare cases"; offering both appearances from system settings, with no in-app switch, is the expected behaviour and also helps Liquid Glass adapt.
+- Level-up celebrations should be short, skippable, replaced by a fade when Reduce Motion is on, and carried by one "success" haptic rather than repeated impacts.
+- For a web or hybrid build, Liquid Glass comes only with native system components; imitating it in the content area would go against "Don't use Liquid Glass in the content layer" (applies to native apps; for a web app this is a design caution, not a rule Apple enforces).
 
 ### Gaps
-- The HIG pages Color, Accessibility, Materials, HealthKit, Motion and Playing haptics could not be scraped on the first attempt (HTTP 403/424 from the scraper); their content is not yet quoted here.
+- The Color page is long and only its first part was read; later sections (system colour specifications and values) were not extracted.
+- App Store Review Guidelines for health claims and for AI coaching (medical-advice wording, data use for health data) were not covered here.
+- No device test was run; all contrast figures are calculated, and Liquid Glass behaviour with Reduce Transparency was not observed on a phone.
+- The HIG pages have no visible revision date in what I read; they are cited as read on 2026-12-08.
 
 ---
 
-Treg spend so far (first save): about USD 0.116 of the 0.60 cap (478 scripted calls + 3 manual calls; largest single call USD 0.001).
+Treg spend, total for this research: about USD 0.116 of the 0.60 cap (478 scripted calls logged in `cost_log.jsonl` = USD 0.11555, plus 3 manual test calls; largest single call USD 0.001; no call above the USD 0.02 limit). The later HIG, font-licence and Apple pages were read with the free web fetch tool, not through Treg.
