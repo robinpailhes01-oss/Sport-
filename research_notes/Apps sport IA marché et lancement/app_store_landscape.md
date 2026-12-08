@@ -39,7 +39,7 @@ Version 2.0 is a 3-week-old French indie app (released 15 November 2026, 6 ratin
 
 ### Gaps
 - No download or revenue estimate for Version 2.0 was found on any tracker (too new): "not found".
-- TikTok account, follower count and video views for V2: not found (no TikTok link on the site; TikTok was not queried).
+- TikTok account, follower count and video views for V2: not found (no TikTok link on the site; a web search on the app name and "usev2zero" returned only App Store pages; TikTok itself was not queried).
 - Free-trial length and whether the paywall is hard (before any use) or soft: not stated on the App Store page; not tested in the app.
 - The identity behind "Ennasri" beyond the seller name and the bundle ID string of another app is not confirmed by a primary source; no company registration was looked up.
 
@@ -157,6 +157,7 @@ The recent small-team winners are Cal AI (2024), Bevel (2024), Liftoff (2023, sc
 ### Inferences
 - In France a new AI gym app can reach the top 30–80 free in Health & Fitness within 3–6 months with only a few hundred ratings (IRONIQ, Fibi, Bulkletic): the French chart is shallow, so chart entry is achievable, but several clones are doing it at the same time.
 - French traction for English-only Liftoff (8,554 ratings, about 10% of ad spend) shows French 18–24 men adopt the "ranked gym" concept even without translation; a native French product with the same loop has a language advantage that Liftoff has not closed.
+- Symmetry is the proof that the "ranked gym app" can be won in a single non-English language first (Spanish) by a three-person team using only organic creator videos; nobody has yet done the equivalent in French at that scale (the French apps in the chart have 400–500 ratings, Symmetry reports 3M+ downloads).
 - Money in French fitness still goes mainly to creator-led programs (TSE, Grity, Fitness Camp) at 10–17 €/month: brand/creator trust outsells "AI" in France today.
 
 ### Gaps
@@ -252,4 +253,4 @@ Method: for each keyword the top 25 results were captured on 2026-12-08 in the F
 - The ranking order comes from a scraper and may differ from what a logged-in iPhone user sees (personalisation, ads slot, device).
 - Keyword difficulty scores from ASO tools: not found (not queried, to stay within budget).
 
-Treg spend for this research: USD 0.0229 in total across 96 logged calls (cap USD 0.70; no endpoint above USD 0.02 per call was used). All other sources (Apple pages, iTunes API, RSS charts, third-party pages) were free direct fetches.
+Treg spend for this research: USD 0.0259 in total across 99 logged calls (cap USD 0.70; no endpoint above USD 0.02 per call was used). All other sources (Apple pages, iTunes API, RSS charts, third-party pages) were free direct fetches.
