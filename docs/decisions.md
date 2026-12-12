@@ -12,6 +12,13 @@ Une ligne datée par décision de Robin, avec la raison. Les interprétations de
 
 Interprétation de Claude (à confirmer par Robin) : la cible de départ devient « les gens comme Robin », c'est-à-dire des sportifs équipés d'un WHOOP ou d'une montre, et non plus les débutants recommandés dans le premier rapport.
 
+## 2026-12-13
+
+- **WHOOP n'était qu'un exemple, pas une cible ni une intégration prioritaire.** Raison : Robin, « whoop c'était juste un exemple, on n'est pas obligé de le faire direct ».
+- **Une IA qui crée les plans d'entraînement fait partie du produit.** Raison : Robin, « on rajoute ou intègre une IA qui fait les plans ».
+- **La récupération se saisit à la main par l'utilisateur** (par exemple son score du matin, quel que soit l'appareil, ou son ressenti). Raison : Robin, « la personne pourra simplement mettre à la main sa récupération ». Interprétation de Claude : « récupération groupe » dans le message dicté = sa récupération, saisie à la main.
+- **Conception du produit menée avec plusieurs agents** à partir des deux recherches, pour une app « utile et indispensable ».
+
 ## Encore ouvert
 
 - Le design (garder Volt Protocol ou identité wellness claire).
