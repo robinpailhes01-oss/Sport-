@@ -42,9 +42,9 @@ Input each morning, two taps: either a device score 0–100 or a feeling 1–5. 
 - **Memory**: a visible, editable list "Ce que le coach sait de toi" (max ~20 short notes: dislikes, constraints, injuries, schedule). Sent on every call; nothing hidden is remembered. Notes can be deleted.
 - **Editable plans**: every session, exercise, order and day is editable (11 % of negative reviews = can't customise, market report §product). Edited items get `lockedByUser: true`; re-plans must keep them (validator enforces).
 - **Off switch**: Réglages → "Coach IA" off → template plan + same daily rules, no data leaves the phone [E: "I just wanna an option to turn it off", r/whoop, market report].
-- **Safety guardrails** [J unless cited]: injuries exclude exercises whose primary muscle is in the injured area (needs an injury→`MuscleKey` map); "douleur" (not "courbatures") during a set → exercise removed for today, swap offered from the same movement pattern, and if it repeats, "parle-en à un médecin ou kiné"; red-flag words at onboarding (douleur thoracique, malaise, essoufflement anormal, grossesse, opération récente) → no AI plan, message to see a doctor. Disclaimer "pas un avis médical" on onboarding and plan screen [E: Apple 1.4.1, market report §5]. "Signaler ce plan" button + published contact [E: Apple 1.2]. No calories, no weight-loss targets, no body judgement.
-- **Minors** [J]: ask birth year; under 18 → app works with template plans, AI off (sidesteps health-data consent for minors and ad-policy rules on body promises for minors, market report §ads).
-- **French**: system prompt in French, output schema descriptions in French, game vocabulary in English (ASCENT convention); tutoiement.
+- **Safety** [J unless cited]: injuries exclude exercises loading the injured area (injury→`MuscleKey` map); "douleur" (not "courbatures") during a set → exercise dropped today, same-pattern swap offered, and if it repeats "parle-en à un médecin ou kiné"; red flags at onboarding (douleur thoracique, malaise, grossesse, opération récente) → no AI plan, see a doctor. "Pas un avis médical" on onboarding and plan screens [E: Apple 1.4.1]; "Signaler ce plan" + published contact [E: Apple 1.2]. No calories, weight targets or body judgement.
+- **Minors** [J]: birth year asked; under 18 → template plans, AI off.
+- **French**: prompt and schema descriptions in French, tutoiement, game words in English (ASCENT convention).
 
 ## 4. Architecture (non-developer team)
 
@@ -116,7 +116,7 @@ interface PlanSession {
 ```
 Loads are **not** in the plan: the engine computes them at session time from logged sets (`suggestNextSet`), so the AI cannot prescribe a dangerous weight. Needed engine additions: `equipment` tags on `Exercise`, injury→muscle map, `validatePlan()`, rep ranges in `WorkoutBlock`.
 
-**System prompt outline** (not the prompt): (1) role: "tu écris un plan de 1 à 6 semaines pour un pratiquant équipé d'une montre, en français, tutoiement"; (2) hard rules mirroring `validatePlan` (catalogue keys only, equipment, injuries, locked items, budget, volume ranges, deload placement, no loads); (3) how to use history (stagnation → change rep scheme; neglected muscles → ≤2 corrective blocks); (4) explanation style: one sentence, a user number, no hype, no medical claims; (5) refusal path: red flags → return the "see a professional" variant; (6) the exercise catalogue (stable, cached); then per-request user data last. No persona of a real person.
+**System prompt outline**: (1) role: plan of 1–6 weeks for a wearable-equipped lifter, French, tutoiement, no persona; (2) hard rules mirroring `validatePlan` (catalogue keys, equipment, injuries, locked items, budget, volume, deload, no loads); (3) using history (stagnation → change rep scheme; neglected muscles → ≤2 corrective blocks); (4) explanations: one sentence, a user number, no hype or medical claims; (5) red flags → "see a professional" variant; (6) exercise catalogue (stable, cached); user data last.
 
 ## 7. Not in v1, and why
 
