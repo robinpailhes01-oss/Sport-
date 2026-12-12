@@ -1,27 +1,33 @@
 # État du projet
 
-*Mis à jour le 8 décembre 2026.*
+*Mis à jour le 12 décembre 2026.*
 
-## Dernière tâche : étude de marché « apps sport IA » et plan de lancement App Store
+## Où on en est
 
-- **Rapport complet** : `reports/Apps sport IA marché et lancement.md`
-- **Notes de recherche détaillées** (six fichiers, avec toutes les sources) : `research_notes/Apps sport IA marché et lancement/`
-- Données collectées via Treg (App Store, avis, Reddit, X, TikTok, Instagram). Coût total : environ 0,46 $.
+Deux recherches sont terminées, aucun code de la nouvelle app n'existe encore. ASCENT (ce dépôt) reste le prototype web, inchangé.
 
-Aucun code de l'app n'a été modifié pendant cette tâche. ASCENT reste tel qu'il était (Phase 1, direction Volt Protocol).
+| Rapport | Contenu |
+|---|---|
+| `reports/Apps sport IA marché et lancement.md` (8 déc.) | Marché, concurrents, avis clients, TikTok/Instagram, design, prix, règles Apple |
+| `reports/Process app iOS WHOOP et distribution.md` (12 déc.) | Chemin vers TestFlight avec Expo, composants, WHOOP, avis des sportifs équipés, distribution, contenu de la v1 |
+
+Notes détaillées et sources : `research_notes/` (un dossier par rapport). Crédit Treg dépensé pour la 2e recherche : environ 0,14 $ sur le plafond de 1 $.
+
+Décisions déjà prises : voir `docs/decisions.md` (nouvelle app, WHOOP plus tard, objectif TestFlight).
 
 ## Décisions en attente de Robin
 
-Rien n'est tranché. Le rapport donne les options et une recommandation pour chacune :
+1. Valider ou corriger le contenu de la v1 (tableau de la partie 6 du rapport du 12 déc.).
+2. La cible : les gens comme Robin (WHOOP, Apple Watch, Garmin) ou les débutants.
+3. Le design : Volt tel quel, Volt adouci avec mode clair, ou « Sable & Sauge ».
+4. Corps seul ou corps + quêtes de récupération.
+5. Le nom de l'app.
+6. Le prix (avant la bêta publique seulement).
+7. Son cadre : heures par semaine, budget, règle d'arrêt.
 
-1. La cible (recommandé : francophones qui débutent ou reprennent le sport).
-2. Corps seul ou corps + mental (recommandé : corps, avec une stat « mental » calculée).
-3. Le design (recommandé : nouvelle identité claire « Sable & Sauge » pour la nouvelle app ; Volt Protocol reste sur ASCENT).
-4. La place d'ASCENT (recommandé : nouvelle app Expo qui réutilise `lib/engine`).
-5. Le modèle d'argent, le compte fondateur à l'écran, le cadre (temps, budget, critère d'arrêt), le nom, la société comme éditeur.
+## Prochaines actions de Robin (avant que l'agent puisse coder)
 
-Dès qu'une décision est prise : la noter, datée et avec sa raison, dans le fichier de décisions.
-
-## Prochaine étape
-
-Après les décisions 1 à 4 : rendez-vous expert-comptable, administratif Apple (D-U-N-S, programme développeur), ouverture des comptes TikTok et Instagram, maquettes de 3 écrans en 2 directions.
+1. App Store Connect : accepter le dernier contrat, déclarer le statut de professionnel européen, répondre au classement par âge.
+2. Créer un compte expo.dev et un jeton d'accès, à ranger dans les secrets de l'environnement (jamais dans le chat).
+3. Choisir un nom provisoire.
+4. Activer l'extension officielle Expo dans Claude.
