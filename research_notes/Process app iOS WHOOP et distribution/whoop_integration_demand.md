@@ -1,6 +1,6 @@
 # WHOOP integration (technical/contractual) and demand for a recovery-aware, game-like workout app — state as of 2026-12-12
 
-(Work in progress — notes written incrementally. Raw pages saved under /tmp/claude-0/s/841276127160/scratchpad/data2/whoop/.)
+(Notes completed 2026-12-12. Raw pages saved under /tmp/claude-0/s/841276127160/scratchpad/data2/whoop/.)
 
 ## Part 1.1 — What the official WHOOP Developer Platform offers (API v2, OAuth, scopes, data, write access, webhooks, rate limits, real-time HR)
 
@@ -132,3 +132,167 @@ Every major wearable now gates its cloud API (OAuth + review): Oura (membership 
 ### Gaps
 - Did not confirm on aggregator docs that WHOOP is a supported source for each (Terra/Junction/ROOK/Spike pages do not name WHOOP).
 - Garmin fee amounts and current application status unverified.
+
+## Part 2.1 — What WHOOP users complain about for strength training / workout tracking (with counts) — and the opposite view
+
+### Takeaway
+The complaint is real and recurring in 2026: on r/whoop, Strength Trainer is repeatedly called clunky/slow, manual set-by-set logging is a chore, many lifters log in Hevy/Fitbod/MacroFactor/notes and then re-enter or paste into WHOOP because there is **no direct import of sets/reps/weights**, the exercise library misses moves, and Strain for lifting is distrusted. But the posts are small (mostly 1–80 upvotes), a sizable minority says Strength Trainer "works fine" once routines are set up, and the most common coping strategy is simply "use Hevy alongside + WHOOP's AI paste". The pain is concentrated on *logging friction and integration*, not on a lack of motivation/game. WHOOP announced on 2026-12-01 a rebuilt Strength Trainer with automatic set/rep detection for February 2027, which targets exactly the top complaint.
+
+### Method and counts (my sample, label as indicative)
+- Sample: 6 Reddit keyword searches (sorted by relevance, past year) → 87 unique r/whoop posts dated 2026-01 to 2026-12, of which **~38 are specifically about strength/workout logging**; plus 204 top comments from 6 key threads; plus 448 WHOOP App Store reviews (340 US, 108 FR; most-recent + most-helpful pages) of which 61 mention workouts/gym/strength; plus 2 X searches (~40 posts). Raw data: /tmp/claude-0/s/841276127160/scratchpad/data2/whoop/.
+- Manual tally of the ~38 strength-specific r/whoop posts (a post can carry several themes):
+  | Theme | Posts (of ~38) |
+  |---|---|
+  | Strength Trainer UX slow/clunky/buggy (incl. no live activity, can't edit, HR stuck) | 9 |
+  | Manual set-by-set logging / double entry with another app | 9 |
+  | No import/integration from Hevy, Fitbod, MacroFactor etc. | 6 |
+  | Strain / heart-rate accuracy for lifting distrusted | 6 |
+  | No progression view / programs / progressive-overload suggestions | 5 |
+  | Exercise library missing moves / custom exercises | 3 |
+  | Positive / satisfied with Strength Trainer or WHOOP AI workouts | 8 |
+  | Users building their own WHOOP-powered coach/app/dashboard | 6 (5 r/whoop + 1 X) |
+- Automated keyword pass over the 204 comments (noisy, indicative only): manual-logging/double-entry terms 30, "uses another app" (Hevy/Strong/Fitbod/MacroFactor/Ladder/notes) 38, UX-negative terms 29, strain-accuracy terms 23, integration terms 23, positive "works fine/love it" 15.
+- App Store reviews (WHOOP id 933944389): among 61 workout-related reviews, keyword themes = strength-trainer/lifting 18, manual logging 11, integration with other apps 10, plans/programs 9, strain accuracy for lifting 5. FR sample (108 reviews) has only 2 strength-specific complaints.
+
+### Cited Findings — complaints (dated, with score)
+- "It is so slow, and the UX is so terrible … Adding/removing sets, adding exercises, changing weight is so annoying. I use a different app during the workout and then transfer the results in bulk at the end (manually)." — [r/whoop, 2026-10-28, 43 pts, 27 comments](https://www.reddit.com/r/whoop/comments/1xhjczg/strength_trainer_desperately_needs_improvement/)
+- "This is not a complaint thread about Strength Trainer. I think any serious lifter already knows how dogshit it is." Top reply (16 pts): "Hevy. Then I start a weightlifting activity on Whoop. After, I screenshot the exercises in Hevy and use the Whoop AI to add in the exercises for strain calculations." Other replies: Fitbod ("I never need to think what I will do at the gym"), Strong, Ladder, Liftosaur. — [r/whoop, 2026-08-16, 9 pts, 49 comments](https://www.reddit.com/r/whoop/comments/1vqbhjm/what_app_do_you_use_for_weight_lifting/)
+- "switching from Fitbod to the Whoop Stregth Trainer has been really irritating … the keyboard covers up the end set button … the rest timer is on a completely different page … I also get annoyed with the lack of built in exercises." — [r/whoop, 2026-06-29, 66 pts](https://www.reddit.com/r/whoop/comments/1uit5nl/whoop_please_just_hire_me_to_whatever_team_works/)
+- "there is no way to edit a strength trainer session after completing it." — [r/whoop, 2026-08-28, 78 pts](https://www.reddit.com/r/whoop/comments/1w0rdca/i_find_it_baffling_that_in_an_expensive_and/)
+- "Its really frustrating having to unlock my phone to start/stop every set! We have live activities in every other workout" — [r/whoop, 2026-12-08, 22 pts](https://www.reddit.com/r/whoop/comments/1yg5jdl/me_waiting_for_over_a_year_to_have_live/)
+- "I use hevy to track my workouts is there any easy way to import this in to whoop?" — [r/whoop, 2026-04-17, 21 pts, "I hate using strength trainer and or manual inputting workouts"](https://www.reddit.com/r/whoop/comments/1so4i7z/i_hate_using_strength_trainer_and_or_manual/)
+- "the sets, reps and weights don't come across, so I have to add them by hand in Strength Trainer to get Muscular Strain." — [r/whoop, 2026-11-25](https://www.reddit.com/r/whoop/comments/1y4v9v4/how_do_you_log_strength_workouts_with_whoop_a/)
+- Integration wish from another app's community: "Now if only the devs could do what no other app can, and work with Whoops API directly to automatically add exercises to the Strength Trainer." — [r/MacroFactor, 2026-02-03, 15 pts](https://www.reddit.com/r/MacroFactor/comments/1qufu45/workouts_successfully_integrated_with_whoop/)
+- Strain/HR for lifting: "Whoop instead tells me my heart rate remained at 100-105, before, during, and after the set … I would not recommend it to anyone for strength training yet" — [r/whoop, 2026-06-16, 9 pts](https://www.reddit.com/r/whoop/comments/1u7hsop/whoop_subpar_for_strength_training/); "Is Lifting Strain made up? … Seems like a bogus guess based off tonnage" — [r/whoop, 2026-08-18](https://www.reddit.com/r/whoop/comments/1vrtqwe/is_lifting_strain_made_up/); Whoop MG bodybuilder: "I log every session by hand in a paper notebook … it's too clunky and half my exercises aren't in there" — [r/Cirqa, 2026-09-05](https://www.reddit.com/r/Cirqa/comments/1w7pe7s/whoop_mg_life_cirqa_for_heavy_lifting/)
+- Progression/programs: "Where is Strength Trainer Exercise Trends? Announced on August 1st 2025, it has been 7 months." — [r/whoop, 2026-03-10, 10 pts](https://www.reddit.com/r/whoop/comments/1rpw54y/where_is_strength_trainer_exercise_trends/); "will Whoop suggest or automatically increase the weight next time, for example by 2.5 kg?" — [r/whoop, 2026-09-30](https://www.reddit.com/r/whoop/comments/1wu749u/whoop_strenght_trainer/); "why does whoop not have something like that [Runna]? … a nice interface with specific workouts would be really great." — [r/whoop, 2026-05-27](https://www.reddit.com/r/whoop/comments/1tovqgc/training_plans_in_whoop/)
+- Low adoption hint (self-reported, timeframe unclear): "I got an achievement the other day for logging 5 Strength Trainer activities that said put me in the top 7% of Whoop users." — [comment, 13 pts, 2026-12-01](https://www.reddit.com/r/whoop/comments/1ya7mp7/coming_next_strength_trainer_updates_january/)
+- App Store US: "Strength Trainer is doodoo, AI is even doodooier … There are buttons overlaying other buttons … Want to move a set out of a superset mid workout? Crash!" (3★, 2026-11-12, review id 14783141027); "I use FitBod … Whoop literally doesn't understand 1/4 of the uploaded exercises … I'm dropping whoop when my annual subscription comes up for renewal in April 2027" (3★, 2026-12-01, id 14858501216); "I'm using a basic tracker and a dedicated workout app instead." (3★, 2026-12-05, id 14875342183); "hoping they did some major updates to the strength trainer section…NOPE." (1★, 2026-06-16, id 14190040621) — [App Store US, WHOOP reviews](https://apps.apple.com/us/app/id933944389?see-all=reviews)
+- App Store FR: « il faut déclarer les sessions de sport soit même » (1★, 2026-10-18, id 14680559184); « quand je renseigne un entraînement … je ne peux pas défiler vers le bas dans la sélection des exo » (2★, 2025-12-27, id 13561672639) — [App Store FR, WHOOP reviews](https://apps.apple.com/fr/app/id933944389?see-all=reviews)
+- X: "Has anyone found a great AI-native workout app? Thinking something that combines the workout tracking in Strong/Hevy combined w the AI recommendations in Whoop" — [@Pranit, 2026-05-13](https://x.com/i/web/status/2054400246973927545); "Why hasn't whoop built a real strength training app within whoop? Sure strength trainer is ok but it lacks almost all good features of strong/alpha progress/etc." (19 likes) — [X, 2026-07-23](https://x.com/i/web/status/2080336144588493269); "Sick of the lack of features in whoop and the bugs so just made my own version of the strength trainer." — [X, 2026-12-09](https://x.com/i/web/status/2130806931686387912)
+- WHOOP community forum feature request (2026-08-17, 2 replies, no staff reply) asks for: "Track exercises, sets, reps and weight", "WHOOP automatically detects individual sets and rest periods", "Show progression for individual exercises", "Personal records and progression over time", "A proper history of strength workouts". — [community.whoop.com](https://www.community.whoop.com/t/feature-request-a-much-better-strength-training-experience/15924)
+
+### Cited Findings — opposite view (satisfied / "just use Hevy alongside")
+- Top comment (19 pts) on the "desperately needs improvement" thread: "I use it 4 times a week for the last 2.5 years and it's honestly fine and actually one of my favourite features about Whoop"; another: "Strength trainer is one of the best features!" — [r/whoop, 2026-10-28](https://www.reddit.com/r/whoop/comments/1xhjczg/strength_trainer_desperately_needs_improvement/)
+- "Everything is logged on Whoop via strength trainer … If you stick to the same routine and just need to adjust the weight as your progress it's pretty easy." (9 pts, top comment); "Strength Trainer. It works just fine"; "it's sufficient once you build your stuff"; and "I use macrofactor … The difference of that vs using strength trainer is like 0.1 strain. Not worth it to use str trainer" — [r/whoop, 2026-11-25](https://www.reddit.com/r/whoop/comments/1y4v9v4/how_do_you_log_strength_workouts_with_whoop_a/)
+- "Strength Trainer Update!! Opened my app and now see PRs and history for each exercise!! Finally feel like the feature is really usable." — [r/whoop, 2026-05-21, 53 pts](https://www.reddit.com/r/whoop/comments/1tjgr1u/strength_trainer_update/)
+- "PSA for those who use Hevy … use the whoop ai to log sets and reps just by telling it what you did … Kudos to the devs" — [r/whoop, 2026-03-07, 70 pts](https://www.reddit.com/r/whoop/comments/1rn1r17/psa_for_those_who_use_hevy/)
+- "The Coach now provides workouts on request and those workouts can be auto added into Strength Trainer, including reps and weight. Good step in the right direction" — [r/whoop, 2026-02-21, 43 pts](https://www.reddit.com/r/whoop/comments/1ram5en/strength_trainer_new_features/)
+- "Strength Trainer works really well for tracking my gym sessions" (in a thread about switching to Fitbit Air) — [r/whoop, 2026-08-03, 34 pts](https://www.reddit.com/r/whoop/comments/1vegvu8/has_anyone_actually_switched_from_whoop_to_fitbit/)
+- App Store US 5★ "strength training is now also great … since the update for the new heart rate algorithm around July 2026, now it works great" (2026-11-16, id 14796734509); 5★ "The only wearable to use if you train with weights" (2026-01-18, id 13646533762) — [App Store US, WHOOP reviews](https://apps.apple.com/us/app/id933944389?see-all=reviews)
+- Earlier research (same project): r/whoop "Whoop AI is legit slop" (2026-05-16, 164 pts) and "Why can't whoop continue to progress? Bevel is now winning" (2026-10-02, 62 pts) — [r/whoop](https://www.reddit.com/r/whoop/comments/1tf6oln/whoop_ai_is_legit_slop/); [r/whoop](https://www.reddit.com/r/whoop/comments/1wvrwyr/why_cant_whoop_continue_to_progress_bevel_is_now/)
+
+### Inferences
+- The demand signal is "less friction logging lifts + my lifts counted in WHOOP Strain", which is a *data-plumbing* problem a third-party app **cannot fully solve** (the API is read-only, so the app cannot push sets/reps into WHOOP's Muscular Strain). A third-party app can solve "plan + log + progression + game" well, but the user would still have WHOOP's Strain under-counting the session unless WHOOP adds import.
+- I found almost no posts asking for *game-like goals* on top of WHOOP; requests are about logging UX, programs/progression and integration. Gamification is an untested hypothesis for this audience (earlier project research found gamified gym apps such as Liftoff succeed with young men generally, not WHOOP users specifically).
+- Engagement levels are modest: the biggest strength complaint posts reach 43–78 upvotes, vs 145 for WHOOP's own announcement and 2,542 likes / 504,616 views for the CEO's MotionTrace post — the "noise" is a vocal minority of a 3M-member base.
+
+### Gaps
+- Reddit search returns at most ~25 posts per query; counts are a convenience sample, not prevalence.
+- No WHOOP-published share of members who use Strength Trainer.
+
+## Part 2.2 — Apps that already sit on top of WHOOP / recovery data, and whether any adapts the day's workout to WHOOP Recovery with game-like progression
+
+### Takeaway
+No app found (as of 2026-12-12) that **reads WHOOP Recovery through the API, adapts the day's strength workout to it, and has game-like progression**. The pieces exist separately: WHOOP's own Strength Trainer + AI coach (builds workouts, uses Recovery per a Wareable report, adds achievements/January challenge), recovery-aware endurance tools (Zwift, intervals.icu, TrainingPeaks, FORM) that get the WHOOP Recovery via partnerships, Apple-Health-based adaptive coaches (SensAI, Training Today, Incredible) that cannot see WHOOP Recovery, loggers (Hevy, Strong, Fitbod, MacroFactor Workouts) that reach WHOOP only as generic workouts via Apple Health or via Strava, and gamified loggers (Liftoff, etc.) with no WHOOP link. Several indie builders on r/whoop are attempting "WHOOP-adaptive AI coach" apps, so the niche is crowded with hobby projects but has no leader.
+
+### Cited Findings
+| App | Link to WHOOP / recovery | Price (from App Store / pages) | App Store rating FR / US (count) | Source |
+|---|---|---|---|---|
+| WHOOP (id 933944389) | Native Strength Trainer, AI-built workouts, achievements | membership (One $199 / Peak $239 / Life $359 per yr, US) | FR 4.76 (4,688) / US 4.81 (102,180) — fetched 2026-12-12 | [App Store FR](https://apps.apple.com/fr/app/id933944389); [App Store US](https://apps.apple.com/us/app/id933944389) |
+| Hevy | No direct WHOOP link; since May 2026 Hevy lifts reach WHOOP through Strava ("exercises with sets, reps, and weights", "Garmin Via Strava"-style labels) per WHOOP's changelog as quoted by SensAI | Pro $2.99–3.99/mo, $23.99/yr, $74.99 lifetime (US) | FR 4.9 (12,696) / US 4.92 (107,784) — Dec 2026 | [SensAI blog](https://www.sensai.fit/blog/apps-that-work-with-whoop); earlier project notes `app_store_landscape.md`; [App Store US](https://apps.apple.com/us/app/id1458862350) |
+| Strong | Apple Health only (generic workout in WHOOP) | $4.99/mo, $23.99–29.99/yr, lifetime $79.99–99.99 | FR 4.84 (2,593) / US 4.86 (108,583) | [App Store US](https://apps.apple.com/us/app/id464254577) |
+| Fitbod | Own muscle-recovery model; "there's no Whoop/Fitbod integration" (WHOOP community, Jan 2026); users report Fitbod sync to WHOOP via Apple Health/Strava with unrecognised exercises | $12.99–15.99/mo, $79.99–95.99/yr (US) | FR 4.71 (999) / US 4.81 (291,983) | [App Store US](https://apps.apple.com/us/app/id1041517543); [WHOOP community – Fitbod integration please](https://www.community.whoop.com/t/fitbod-integration-please/13161); [App Store review id 14858501216](https://apps.apple.com/us/app/id933944389?see-all=reviews) |
+| MacroFactor Workouts (released 2026-01-12) | Writes workouts to Apple Health; WHOOP auto-labels them "Weightlifting" (no sets) | not fetched | US 4.84 (5,204) | [App Store search US](https://apps.apple.com/us/app/id6737156524); [r/MacroFactor 2026-02-03](https://www.reddit.com/r/MacroFactor/comments/1qufu45/workouts_successfully_integrated_with_whoop/) |
+| Bevel (Apple Watch based; sued by WHOOP in 2026 for copyright/trade dress/patent) | Competes with WHOOP rather than integrating; "muscle load/freshness" praised on r/whoop | Pro $14.99/mo, $99.99/yr | FR 4.81 (4,395) / US 4.85 (18,859) | [App Store](https://apps.apple.com/us/app/id6456176249); [Inc.](https://www.inc.com/leila-sheridan/whoop-bevel-lawsuit-ceo-response/91326927); [the5krunner 2026-12-03](https://the5krunner.com/2026/12/03/bevel-apple-watch-award/) |
+| Athlytic | Apple Watch recovery score ("Whoop-style"), no WHOOP API | $4.99/mo, $29.99/yr | FR 4.58 (532) / US 4.79 (11,397) | [App Store US](https://apps.apple.com/us/app/id1543571755) |
+| Gentler Streak | Apple Watch readiness/activity, no WHOOP API | $8.99/mo, $39.99/yr | FR 4.62 (351) / US 4.71 (8,932) | [App Store US](https://apps.apple.com/us/app/id1576857102) |
+| SensAI (released 2025-09-05) | Adapts plan to readiness via Apple Health; "Works with Apple Watch, Garmin, Oura, WHOOP … that sync with Apple Health" → no WHOOP HRV/Recovery; 7-day free trial | $6.99/mo, $69.99/yr (US) | FR 4.5 (2) / US 4.7 (46) | [App Store US](https://apps.apple.com/us/app/id6738963099) |
+| Training Today | HRV "Readiness to Train" for endurance athletes, Apple Watch | not fetched | FR 4.46 (238) / US 4.58 (2,656) | [App Store](https://apps.apple.com/us/app/id1507992127) |
+| Incredible (released 2026-07-09) | Readiness + strength logging + plans + AI coaches, Apple Watch/Garmin; WHOOP not mentioned | free (per listing) | FR 4.85 (13) / US 4.81 (101) | [App Store](https://apps.apple.com/us/app/id6761727962) |
+| Zwift, intervals.icu, TrainingPeaks, FORM, pliability, Cronometer | Official WHOOP partners/links that receive Recovery (Zwift: "Zwift uses your recovery score to adapt your personalized recommendations"); endurance/mobility/nutrition, not lifting | intervals.icu free; TrainingPeaks Premium $19.95/mo | not fetched | [SensAI blog, 2026-11-02](https://www.sensai.fit/blog/apps-that-work-with-whoop) |
+| Indie WHOOP builders | TrainSmarter ("builds and adapts my training plan based on my Whoop data", r/whoop 2026-04-11); a social app for WHOOP friends (2026-07-21); Claude-based auto-adjusting plans (2026-08-18, 2026-10-24); VitalTrends/sbl on X (Dec 2026) | — | — | [r/whoop TrainSmarter](https://www.reddit.com/r/whoop/comments/1sif8ld/i_built_an_ai_training_coach_that_actually_uses/); [r/whoop social app](https://www.reddit.com/r/whoop/comments/1v2iclz/built_a_fitness_app_for_friends_that_works_with/); [r/whoop Claude plan](https://www.reddit.com/r/whoop/comments/1vrrqx2/autoadjusting_training_plan_from_whoop_data/) |
+
+- Ratings/prices for Hevy, Strong, Fitbod, Bevel (prices), Athlytic, Gentler Streak come from the earlier project research `/home/user/Sport-/research_notes/Apps sport IA marché et lancement/app_store_landscape.md` (Dec 2026); WHOOP, Bevel counts, SensAI, Training Today, Incredible, MacroFactor Workouts counts were re-fetched on 2026-12-12 via App Store search.
+- A Wareable article (undated in search result) says the updated WHOOP Strength Trainer AI "factors in your recent lifting history, volume trends, and—probably most crucially—your current Recovery score" (page returned 403; search-snippet level only). — [Wareable](https://wareable.com/fitness-trackers/whoop-coach-ai-strength-trainer-workout-builder-update)
+- WHOOP already uses light game mechanics: "January Jumpstart — January 1–31: Set a goal to be active 10, 20, or 30 days in January … earn an achievement at each milestone … See which people you follow have joined" — [WHOOP post on r/whoop, 2026-12-01, 145 pts](https://www.reddit.com/r/whoop/comments/1ya7mp7/coming_next_strength_trainer_updates_january/); and Strength Trainer achievements exist ("Strength trainer achievement", [r/whoop 2026-11-24](https://www.reddit.com/r/whoop/comments/1y4nqrb/strength_trainer_achievement/)).
+
+### Inferences
+- The "workout layer + WHOOP Recovery + game" combination is open, but the nearest threat is WHOOP itself (it owns the Recovery number, the band, the AI coach and is adding achievements and auto rep counting).
+- Hevy (free, 4.9★, >100k US ratings) is the default "alongside" app; a newcomer competes first with "Hevy + WHOOP AI paste", which costs the user nothing extra.
+
+### Gaps
+- Did not verify whether Fitbod/Hevy read WHOOP Recovery via any official route (no evidence found).
+- Strava's partner mechanism for sending sets/reps into WHOOP was not checked; whether a new app could use it is unknown.
+
+## Part 2.3 — Size of the WHOOP user base and share that lifts
+
+### Takeaway
+Official: "over 2.5 million members" (2026-03-31) and "over 3 million active WHOOP members" (Year in Review, 2026-12-08); CEO forecast "nearly 4 million" by end-2026 (as reported by Sacra, Nov 2026). Strength is big inside WHOOP: strength-based activities were **28.52% of all WHOOP-logged workouts in 2025**, weightlifting was the fastest-growing activity (+122%), and members logged 4.32 billion reps in Strength Trainer in the 12 months to 2026-11-01. No France figure exists publicly.
+
+### Cited Findings
+- "WHOOP … has raised $575 million in Series G funding at a $10.1 billion valuation"; "over 2.5 million members around the world"; "In 2025, bookings grew 103% year-over-year, exiting the year at a $1.1B run rate"; "In 2025, WHOOP operated cash flow positive"; expansion "across Europe, the GCC, Latin America, and Asia". — [Mubadala/WHOOP release, 2026-03-31](https://www.mubadala.com/en/news/whoop-raises-dollar-575-million-at-dollar-10-billion-valuation-to-advance-global-health-platform)
+- "In 2026, over 3 million active WHOOP members collectively recorded: … 788.10 million activities … 4.32 billion reps in Strength Trainer" (period 2025-11-02 to 2026-11-01 per Android Authority); walking was the most recorded activity (215.8M sessions). — [WHOOP 2026 Year in Review, 2026-12-08](https://www.whoop.com/gb/en/thelocker/whoop-year-in-review-2026); [Android Authority, 2026-12-08](https://www.androidauthority.com/whoop-2026-year-in-review-3744128)
+- "Strength-based activities made up 28.52% of all WHOOP-logged workouts in 2025, up from 27.77% in 2024"; "Biggest growth in 2025: Weightlifting (+122%)". — [WHOOP Year in Review 2025, 2025-12-08](https://www.whoop.com/thelocker/whoop-year-in-review-2025)
+- CEO Will Ahmed (Nov 2026, via Sacra): membership grew "more than 70% annually" for three years, forecast "nearly 4 million members" by year-end (secondary; Sacra's revenue numbers are its own estimates). — [Sacra](https://sacra.com/c/whoop/)
+- France: no member count found in any source searched (French-language search, 2026-12-12). WHOOP app ratings count is FR 4,688 vs US 102,180 (a rough proxy only). — [App Store FR](https://apps.apple.com/fr/app/id933944389)
+
+### Inferences (estimates, labelled)
+- **Estimate:** if ~28.5% of logged workouts are strength-based, a plausible share of members who lift at least sometimes is in the 30–60% range — but workouts ≠ members, so this is a guess, not a statistic. Even 30% of 3M = ~900k lifting members worldwide.
+- **Estimate:** using App Store rating counts as a proxy (FR ≈ 4.6% of US), France might hold a low-percentage share of WHOOP members — on the order of tens of thousands at most; this is a weak proxy and should not be quoted as fact.
+- The 10-member Sandbox + tiered approval means a WHOOP-only launch would in practice reach hundreds, then low thousands, of users in the first year at best.
+
+### Gaps
+- No official share of members using Strength Trainer; the "top 7% for 5 Strength Trainer activities" achievement message is anecdotal.
+- No France/Europe breakdown.
+
+## Part 2.4 — What WHOOP itself shipped or announced in 2025–2026 for strength/workouts/AI (risk that WHOOP closes the gap)
+
+### Takeaway
+WHOOP is actively closing the strength gap: AI-built Strength Trainer workouts (Feb 2026), photo-to-workout import (Sep 2026), Exercise Trends + PRs (May 2026), Strava hub importing sets/reps (May 2026), Peloton/Zwift integrations (Oct 2026), Motra acquisition + **MotionTrace auto-detection of 200+ exercises with automatic set/rep counting, templates, freeform workouts, supersets — coming February 2027**, and Upper/Lower Body Strength scores in Healthspan (Feb 2027, Peak/Life). This removes the #1 complaint (manual logging). What WHOOP still has not announced: structured multi-week programs with progressive overload, and a real game layer (beyond achievements/challenges).
+
+### Cited Findings
+- 2026-02-27 (@WHOOP on X): "Members can ask WHOOP AI to build their next strength workout — based on goals, equipment, injuries, travel, pregnancy, or constraints. You can even upload a photo … WHOOP will generate a Strength Trainer workout". — [X @WHOOP](https://x.com/i/web/status/2027492298838126694)
+- 2026-05-08 (@WHOOP): "Strength Trainer trends and PRs finally land in the coming weeks … Also, deeper integrations with the fitness apps you already use." 2026-05-29: "Introducing Exercise Trends in Strength Trainer" (295 likes). — [X @WHOOP 05-08](https://x.com/i/web/status/2052765479291285918); [X @WHOOP 05-29](https://x.com/i/web/status/2060360516585803794)
+- 2026-05-21 Strava hub upgrade: imports carry "exercises with sets, reps, and weights"; "WHOOP keeps the version with the richer data. No duplicates." (WHOOP What's New, quoted) — [SensAI blog](https://www.sensai.fit/blog/apps-that-work-with-whoop)
+- 2026-09-30 (@WHOOP): "Upload a photo of your workout plan and WHOOP will build it directly in Strength Trainer". — [X @WHOOP](https://x.com/i/web/status/2105297936015888603)
+- 2026-10-28: Peloton and Zwift integrations (CPO Ed Baker quote). — [SensAI blog quoting WHOOP press](https://www.sensai.fit/blog/apps-that-work-with-whoop)
+- 2026-12-01 WHOOP announcement: "Strength Trainer — coming in February: WHOOP MotionTrace will recognize 200+ strength exercises and automatically count sets and reps. Start a supported strength activity without selecting each exercise as you go. Review or correct detected sets, or log them manually. Use the new workout view with your templates, freeform workouts, supersets, and saved history." Also "Strength in Healthspan — coming in February … Upper Body Strength … Lower Body Strength … Available to members 18 and over with WHOOP Peak or WHOOP Life". WHOOP staff in comments: phone must be unlocked to start a supported activity, then can be locked; "Track Activity is now planned for February". — [r/whoop official post, 2026-12-01, 145 pts](https://www.reddit.com/r/whoop/comments/1ya7mp7/coming_next_strength_trainer_updates_january/)
+- CEO Will Ahmed's MotionTrace announcement on X: 2,542 likes, 504,616 views (as captured 2026-12-12). — [X @willahmed](https://x.com/willahmed/status/2127810843093926274)
+- Motra (formerly Train Fitness, Canadian Apple Watch strength-tracking app) acquired; price undisclosed; Motra subscriptions stop 2027-01-01, app removed 2027-03-31. — [TechCrunch, 2026-12-01](https://techcrunch.com/2026/12/01/whoops-fitness-bands-can-now-detect-strength-exercises-automatically/); [Athletech News](https://athletechnews.com/whoop-acquires-motra-startup-that-uses-ai-to-automatically-track-strength-training/) (search level)
+- Earlier: WHOOP acquired PUSH (velocity-based training) — [WHOOP Locker](https://www.whoop.com/ae/en/thelocker/acquires-push-velocity-based-training-solution/) (search level; date not verified); Strength Trainer research article dated 2026-06-19 describes muscular load from "biomechanics, motion sensors, and cardiovascular data". — [WHOOP Locker](https://www.whoop.com/us/en/thelocker/the-research-and-development-behind-strength-trainer)
+- WHOOP vs Bevel lawsuit (District of Delaware, 1:2026cv00289; copyright, trade dress and patent claims; filed March/April 2026; no ruling found) shows WHOOP defends its app's look and feel aggressively. — [Inc.](https://www.inc.com/leila-sheridan/whoop-bevel-lawsuit-ceo-response/91326927); [Justia docket](https://dockets.justia.com/docket/delaware/dedce/1:2026cv00289/92454)
+
+### Inferences
+- High risk that by mid-2027 WHOOP's native experience covers "log my lifts with less effort" for most members. A third-party app's defensible space narrows to: structured programs/periodisation, a motivating game layer, social/cooperative play, French-language lifestyle positioning, and multi-device support — none of which WHOOP has announced.
+- The Bevel lawsuit is a warning to avoid any WHOOP look-alike UI (dark + recovery ring in WHOOP colors + strain dial) beyond what the brand guidelines require for displaying WHOOP data.
+
+### Gaps
+- whoop.com pages (2026 What's New / What's Next) returned 403 to my fetchers; dates for some features come from WHOOP's X posts and secondary sources.
+
+## Part 2.5 — Net assessment: WHOOP-first or device-agnostic (Apple Health first, WHOOP as a connector)?
+
+### Takeaway
+Evidence favours **device-agnostic, Apple Health first, with WHOOP as a premium connector added once the app works on its own**. WHOOP owners are an attractive, paying, data-literate niche with real frustration about strength logging, but they are a small, approval-gated, legally constrained audience whose #1 pain WHOOP is about to fix itself in February 2027.
+
+### Evidence for "WHOOP users first"
+- Clear, repeated pain around strength logging and integration in 2026 (Part 2.1), and explicit wishes for "Strong/Hevy tracking + WHOOP AI recommendations" ([X, 2026-05-13](https://x.com/i/web/status/2054400246973927545)).
+- Large, growing, high-spend base: >3M active members, weightlifting fastest-growing activity, 28.5% of workouts strength-based ([WHOOP YIR 2025](https://www.whoop.com/thelocker/whoop-year-in-review-2025); [WHOOP YIR 2026](https://www.whoop.com/gb/en/thelocker/whoop-year-in-review-2026)).
+- The API gives the exact Recovery %, HRV, RHR and webhooks for free ([WHOOP API](https://developer.whoop.com/api)), and WHOOP's own brand guide shows "Recommended Workout — 34% Recovery" as a *DO* ([Brand PDF](https://developer.whoop.com/assets/files/WHOOP%20-%20Brand%20&%20Design%20Guidelines-bdea3554e94b4ea09e68695b1e8dc8e7.pdf)).
+- No current app combines WHOOP-Recovery adaptation + game progression (Part 2.2).
+
+### Evidence for "device-agnostic, Apple Health first"
+- WHOOP gating: 10-member Sandbox, manual tier reviews, founder must own a WHOOP; WHOOP can terminate access "for any reason and at any time"; anti-compete, no-AI-training, no-permanent-copies, no-brand, no-ads-with-data clauses ([App Approval](https://developer.whoop.com/docs/developing/app-approval); [API Terms](https://developer.whoop.com/api-terms-of-use/)).
+- Read-only API: the app cannot push its logged sets into WHOOP Strain, which is the core of the users' complaint (Part 1.1, Part 2.1).
+- WHOOP is shipping MotionTrace, templates, supersets, AI workout builder and strength scores (Part 2.4) and sues look-alike competitors (Bevel).
+- France is a small slice of WHOOP (no figure; rating-count proxy FR 4,688 vs US 102,180), while Apple Watch/iPhone users are the mass market where Hevy, Liftoff, Bevel already prove demand (earlier project notes).
+- Apple Health already carries WHOOP's sleep, RHR and workouts (not Recovery/HRV), so a HealthKit-based "forme" score works for WHOOP owners too at a basic level ([SensAI quoting WHOOP support](https://www.sensai.fit/blog/apps-that-work-with-whoop)).
+
+### Inferences
+- Pragmatic sequence suggested by the evidence: (1) ship the workout + game loop with Apple Health readiness (own score, own name/colours); (2) add "Connect WHOOP" in Sandbox for 10 beta users to validate whether showing the real WHOOP Recovery changes retention; (3) request Build/Growth tiers with designs that follow the brand guide; (4) market as an Apple-Health app "compatible with WHOOP via the WHOOP API" without the WHOOP name/logo in title, icon or ads.
+- The founder should read the WHOOP API Terms in full and ask a lawyer about the "compete … in any manner", "permanent copies" and AI clauses before charging money for a WHOOP-connected feature. This note is general information, not legal advice.
+
+### Gaps
+- No survey data on how many WHOOP owners would pay for a separate workout app; willingness to pay is untested (an r/whoop user pays "€264 per year" and resents subscriptions — earlier project notes, [r/whoop 2026-11-09](https://www.reddit.com/r/whoop/comments/1xs35qa/i_love_whoop_but_i_genuinely_hate_the/)).
+
+---
+Treg spend by this researcher (from META cost_usd): Reddit search 6 × $0.00188 = $0.01128; Reddit comments 6 × $0.0009 = $0.0054; Parallel web search 1 × $0.001; App Store search + reviews (litescrape) 30 × $0.00015 = $0.0045; X search 2 × $0.0004 = $0.0008. **Total ≈ $0.0230** (budget $0.30). All other fetches used free web search/fetch or direct downloads. Raw outputs: /tmp/claude-0/s/841276127160/scratchpad/data2/whoop/ ; scripts: /tmp/claude-0/s/841276127160/scratchpad/scripts/ (html2txt.py, body.py, reddit_parse.py, whoop_reviews.py, theme_count.py).
